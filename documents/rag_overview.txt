@@ -1,0 +1,2 @@
+Retrieval-Augmented Generation (RAG) is a pattern where you retrieve relevant documents and use them as context for a model. In this project, we build the retrieval side using TF-IDF and cosine similarity.
+A typical retrieval pipeline: load documents → chunk text → vectorize chunks → search for nearest vectors given a query. Cosine similarity measures how related two text chunks are semantically.

@@ -1,0 +1,2 @@
+# Pure Python implementation - no external dependencies required!
+# This RAG system uses simple word frequency matching and cosine similarity.

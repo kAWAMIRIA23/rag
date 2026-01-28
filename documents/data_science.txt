@@ -1,0 +1,2 @@
+Data science is an end-to-end process that includes collecting data, cleaning it, exploring it, building models, and communicating results.
+Exploratory Data Analysis (EDA) helps you understand distributions, missing values, outliers, and relationships between variables. Visualizations like histograms and scatter plots are common.

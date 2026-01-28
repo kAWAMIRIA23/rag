@@ -1,0 +1,2 @@
+Machine Learning (ML) focuses on algorithms that improve their performance at a task through experience. Experience usually means data.
+Supervised learning learns from labeled examples, such as predicting house prices from historical data. Classification predicts categories, while regression predicts numbers.

@@ -1,0 +1,2 @@
+Artificial Intelligence (AI) is the broad field of building systems that can perform tasks that normally require human intelligence. Examples include recognizing speech, understanding language, playing games, and making decisions.
+Machine learning is a subset of AI where systems learn patterns from data rather than being explicitly programmed with rules. A model is trained on examples to make predictions or decisions.
